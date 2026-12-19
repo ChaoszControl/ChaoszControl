@@ -49,8 +49,10 @@
 
 ▰▰▰▱﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌⢷
 
-
 <img width="99" height="56" alt="dx8q1i-b4431b64-a943-42d7-b529-de6c2314059b" src="https://github.com/user-attachments/assets/46838bcc-b31d-42db-bc64-3681ba317480" />
+
+⠀⠀⠀⠀
+
 <img width="239" height="49" alt="mariokart" src="https://github.com/user-attachments/assets/da29898c-9886-4b4d-a6e7-3c05d1118f28" />
 <img width="239" height="49" alt="sonic" src="https://github.com/user-attachments/assets/7934ad55-a402-4343-a7e1-7bf29ab01d48" />
 <img width="239" height="49" alt="fanfic" src="https://github.com/user-attachments/assets/9165a3b6-7849-4553-9437-61d37a4a634c" />
@@ -61,6 +63,7 @@
 
 
 I heart my f/o
+⠀⠀
 
 <img width="99" height="56" alt="Tumblr_l_16776261658911" src="https://github.com/user-attachments/assets/57f1325c-0010-4083-b7db-91aa6542b823" />
 
